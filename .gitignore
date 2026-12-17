@@ -1,5 +1,4 @@
 node_modules/
 dst/
 .wrangler/
-.cloudflare/
 bun.lock
